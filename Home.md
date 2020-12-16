@@ -1,4 +1,4 @@
 Welcome to the PantserWriter wiki!
 
-### [Current Version Notes](https://github.com/Salami-Sam/PantserWriter/wiki/Current-Version-Notes)
+### [Current Version Notes/Added Features](https://github.com/Salami-Sam/PantserWriter/wiki/Current-Version-Notes)
 
